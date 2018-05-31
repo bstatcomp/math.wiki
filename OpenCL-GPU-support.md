@@ -58,7 +58,7 @@ where the user will replace ${CHOSEN_INDEX} with the index of the device and pla
 If you are on Windows append the following lines at the end of the make/local file in order to link with the appropriate OpenCL library:
 
 Nvidia
-``
+```
 CC = g++
 LDFLAGS_OPENCL= -L"$(CUDA_PATH)lib\x64" -lOpenCL
 ```
