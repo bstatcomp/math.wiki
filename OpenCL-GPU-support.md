@@ -4,9 +4,9 @@
 
 Users must have suitable hardware (e.g. Nvidia or AMD gpu), valid OpenCL driver, SDK and a suitable C/C++ compiler installed on their computer. 
 
-#Installation
+# Installation
 
-##Linux
+## Linux
 The following guide is for Ubuntu, but it should be similar for any other Linux distribution. You should have the GNU compiler suite or clang compiler installed beforehand.
 
 Install the Nvidia CUDA toolkit and clinfo tool if you have a Nvidia GPU
@@ -29,10 +29,10 @@ apt-get update
 apt-get install libclc-amdgcn mesa-opencl-icd
 ```
 
-##MacOS
+## MacOS
 Mac's should already have the OpenCL driver installed if you have the appropriate hardware.
 
-##Windows
+## Windows
 Install the latest [Rtools](https://cran.r-project.org/bin/windows/Rtools/) suite if you don't already have it. During the installation make sure that the 64 bit toolchain is installed. 
 
 If you have a Nvidia card, install the latest [Nvidia CUDA toolkit](https://developer.nvidia.com/cuda-toolkit).
