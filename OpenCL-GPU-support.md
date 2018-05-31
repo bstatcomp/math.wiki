@@ -40,7 +40,7 @@ AMD users should use [AMD APP SDK](http://amd-dev.wpengine.netdna-cdn.com/app-sd
 
 Users can check that their installation is valid by running [clinfo](https://github.com/Oblomov/clinfo).
 
-# Setting up the Math Library to run with a GPU
+# Setting up the Math Library to run on a GPU
 
 To turn on GPU computation:
 
