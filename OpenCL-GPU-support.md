@@ -1,5 +1,5 @@
 # OpenCL GPU support
-[Gpu_cholesky_decompose](https://github.com/bstatcomp/math/tree/gpu_cholesky_decompose) branch of stan_math library provides GPU support. It is based on [OpenCL](https://www.khronos.org/opencl/), an open-source framework for writing programs that utilize a platform with heterogeneous hardware. OpenCL is used to speed-up time consuming routines used by Stan. Currently, matrix multiplication and Cholesky decomposition and their derivatives are supported. Other routines will be available in the future. These routines are suitable for programs which require solving large `NxM` matrices (`N>600`) such as algorithms that utilize large covariance matrices.
+[Gpu_cholesky_decompose](https://github.com/bstatcomp/math/tree/gpu_cholesky_decompose) branch of stan_math library provides experimental GPU support. It is based on [OpenCL](https://www.khronos.org/opencl/), an open-source framework for writing programs that utilize a platform with heterogeneous hardware. OpenCL is used to speed-up time consuming routines used by Stan. Currently, matrix multiplication and Cholesky decomposition and their derivatives are supported. Other routines will be available in the future. These routines are suitable for programs which require solving large `NxM` matrices (`N>600`) such as algorithms that utilize large covariance matrices.
 
 # Requirements
 
