@@ -86,7 +86,7 @@ Currently [gp3_example](https://github.com/bstatcomp/cmdstan/tree/gp3_example) b
 In order to use these functions through cmdstan you need to first download the appropriate cmdstan branch. You can do this by running the folllowing command:
 `git clone --recurse-submodules -b gp3_example https://github.com/bstatcomp/cmdstan.git`
 
-After that build the stan compiler by running:
+After that build the stan compiler by navigating to the cmdstan folder and running:
 `make build`
 
 An example model is provided in `examples/GP/', which uses OpenCL Cholesky decomposition. You can check if your OpenCL configuration works by trying to build it.
