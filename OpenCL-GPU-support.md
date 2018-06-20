@@ -86,7 +86,7 @@ Currently [gp3_example](https://github.com/bstatcomp/cmdstan/tree/gp3_example) b
 In order to use these functions through cmdstan you need to first download the appropriate cmdstan branch. You can do this by running the folllowing command:
 `git clone --recurse-submodules -b gp3_example https://github.com/bstatcomp/cmdstan.git`
 
-Then you need to create the make/local in the cmdstan folder as explained [above](#setting-up-the-math-library-to-run-on-a-gpu).
+Then you need to create the make/local file in the cmdstan folder as explained [above](#setting-up-the-math-library-to-run-on-a-gpu).
 After that build the stan compiler by navigating to the cmdstan folder and running
 `make build`.
 
