@@ -57,13 +57,13 @@ OPENCL_PLATFORM_ID=${CHOSEN_INDEX}
 
 where the user will replace ${CHOSEN_INDEX} with the index of the device and platform they would like to use. In most cases these two will be 0. If you are using Windows append the following lines at the end of the make/local file in order to link with the appropriate OpenCL library:
 
-Nvidia
+* Nvidia
 ```
 CC = g++
 LDFLAGS_OPENCL= -L"$(CUDA_PATH)\lib\x64" -lOpenCL
 ```
 
-AMD
+* AMD
 ```
 CC = g++
 LDFLAGS_OPENCL= -L"$(AMDAPPSDKROOT)lib\x64" -lOpenCL
