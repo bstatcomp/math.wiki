@@ -87,7 +87,7 @@ In order to use these functions through cmdstan you need to first download the a
 `git clone --recurse-submodules -b gp3_example https://github.com/bstatcomp/cmdstan.git`
 
 Then you need to create the make/local in the cmdstan folder as explained [above](#setting-up-the-math-library-to-run-on-a-gpu).
-After that build the stan compiler by navigating to the cmdstan folder and running:
+After that build the stan compiler by navigating to the cmdstan folder and running
 `make build`
 
 An example model is provided in `examples/GP/', which uses OpenCL Cholesky decomposition. You can check if your OpenCL configuration works by trying to build it.
