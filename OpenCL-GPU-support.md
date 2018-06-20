@@ -41,7 +41,7 @@ AMD users should use [AMD APP SDK](http://amd-dev.wpengine.netdna-cdn.com/app-sd
 
 Users can check that their installation is valid by running [clinfo](https://github.com/Oblomov/clinfo).
 
-# Setting up the Math Library to run on a GPU
+## Setting up the Math Library to run on a GPU
 
 To turn on GPU computation:
 
@@ -77,7 +77,7 @@ Once you have done the above step, `runTests.py` should execute with the GPU ena
 ./runTests.py test/unit -f opencl
 ```
 
-# Integration with cmdstan
+## Integration with cmdstan
 Currently [gp3_example](https://github.com/bstatcomp/cmdstan/tree/gp3_example) branch of cmdstan has integrated OpenCL support. As of now the follofing OpenCL accelerated functions are supported, more will be added soon:
 * `cholesky_decompose_gpu`
 * `multiply_matrix_gpu`
