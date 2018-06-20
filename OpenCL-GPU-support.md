@@ -69,7 +69,7 @@ CC = g++
 LDFLAGS_OPENCL= -L"$(AMDAPPSDKROOT)lib\x64" -lOpenCL
 ```
 
-# Running Tests with OpenCL
+## Running Tests with OpenCL
 
 Once you have done the above step, `runTests.py` should execute with the GPU enabled. All tests will match the phrase `*_opencl_*` and tests can be filtered such as
 
