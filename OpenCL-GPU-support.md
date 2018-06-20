@@ -90,7 +90,7 @@ Then you need to create the make/local file in the cmdstan folder as explained [
 After that build the stan compiler by navigating to the cmdstan folder and running
 `make build`.
 
-An example model is provided in `examples/GP/', which uses OpenCL Cholesky decomposition. You can check if your OpenCL configuration works by trying to build it.
+An example model is provided in `examples/GP/`, which uses OpenCL Cholesky decomposition. You can check if your OpenCL configuration works by trying to build it.
 * Linux and MacOS: `make examples/CP/cp3`
 * Windows: `make examples/CP/cp3.exe`
 
