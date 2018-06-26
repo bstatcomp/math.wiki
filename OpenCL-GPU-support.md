@@ -38,13 +38,13 @@ Install the latest [Rtools](https://cran.r-project.org/bin/windows/Rtools/) suit
 If you have a Nvidia card, install the latest [Nvidia CUDA toolkit](https://developer.nvidia.com/cuda-toolkit).
 AMD users should use [AMD APP SDK](http://amd-dev.wpengine.netdna-cdn.com/app-sdk/installers/APPSDKInstaller/3.0.130.135-GA/full/AMD-APP-SDKInstaller-v3.0.130.135-GA-windows-F-x64.exe).
 
-Users can check that their installation is valid by running [clinfo](https://github.com/Oblomov/clinfo).
+Users can check that their installation is valid by running [clinfo](https://ci.appveyor.com/api/projects/oblomov/clinfo/artifacts/clinfo.exe?job=platform%3a+x64).
 
 ## Setting up the Math Library to run on a GPU
 
 To turn on GPU computation:
 
-1. Check and record what device and platform you would like to use with [clinfo](https://github.com/Oblomov/clinfo); you will need device and platform index. For Windows, you can directly download the [clinfo binaries](https://ci.appveyor.com/api/projects/oblomov/clinfo/artifacts/clinfo.exe?job=platform%3a+x64).
+1. Check and record what device and platform you would like to use with [clinfo](https://github.com/Oblomov/clinfo); you will need device and platform index.
 2. Open a text file called make/local; if it does not exist, create one.
 3. Add these lines to the make/local file:
 
