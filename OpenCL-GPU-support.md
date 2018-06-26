@@ -44,7 +44,7 @@ Users can check that their installation is valid by running [clinfo](https://git
 
 To turn on GPU computation:
 
-1. Check and record what device and platform you would like to use with [clinfo](https://github.com/Oblomov/clinfo); you will need device and platform index.
+1. Check and record what device and platform you would like to use with [clinfo](https://github.com/Oblomov/clinfo); you will need device and platform index. For Windows, you can directly download the [clinfo binaries](https://ci.appveyor.com/api/projects/oblomov/clinfo/artifacts/clinfo.exe?job=platform%3a+x64).
 2. Open a text file called make/local; if it does not exist, create one.
 3. Add these lines to the make/local file:
 
@@ -90,7 +90,7 @@ After that build the stan compiler by navigating to the cmdstan folder and runni
 `make build`.
 
 An example model is provided in `examples/GP/`, which uses OpenCL Cholesky decomposition. You can check if your OpenCL configuration works by trying to build it.
-* Linux and MacOS: `make examples/CP/cp3`
-* Windows: `make examples/CP/cp3.exe`
+* Linux and MacOS: `make examples/GP/gp3`
+* Windows: `make examples/GP/gp3.exe`
 
 
