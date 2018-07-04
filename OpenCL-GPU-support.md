@@ -82,7 +82,7 @@ Currently [gp3_example](https://github.com/bstatcomp/cmdstan/tree/gp3_example) b
 * `multiply_matrix_gpu`
 * `inverse_gpu`
 
-In order to use these functions through CmdStan you need to first download the appropriate branch. You can do this by running the folllowing command:
+In order to use these functions through CmdStan you need to first download the appropriate branch. You can do this by running the folllowing command (you need to have [git](https://git-scm.com/downloads) installed beforehand):
 `git clone --recurse-submodules -b gp3_example https://github.com/bstatcomp/cmdstan.git`
 
 Then you need to create the make/local file in the CmdStan folder as explained [above](#setting-up-the-math-library-to-run-on-a-gpu).
